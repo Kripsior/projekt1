@@ -10,3 +10,4 @@ Develop nr2
 Develop nr3
 Develop o 15
 master of develop
+Linia dopisana na GitHub.
